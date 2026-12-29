@@ -1,4 +1,6 @@
 [advisories]
+# Preserve coverage of transitive dependencies across cargo-deny versions.
+unmaintained = "all"
 ignore = []
 
 [licenses]
