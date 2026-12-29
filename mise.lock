@@ -97,9 +97,9 @@ url_api = "https://api.github.com/repos/zizmorcore/zizmor/releases/assets/645467
 provenance = "github-attestations"
 
 [[tools."cargo:cargo-deny"]]
-version = "0.20.2"
+version = "0.22.3"
 backend = "cargo:cargo-deny"
-specifiers = ["0.20.2"]
+specifiers = ["0.22.3"]
 
 [[tools."cargo:cargo-mutants"]]
 version = "27.1.0"
